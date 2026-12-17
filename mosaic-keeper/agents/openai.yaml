@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mosaic Keeper · 藏影拼图"
+  short_description: "选中整组照片，每张用一次，按真实主图的明暗和色彩拼成马赛克海报"
+  default_prompt: "请用 $mosaic-keeper 把我指定的全部图片各用一次，按主照片的构图制作高清马赛克海报和手机预览。"

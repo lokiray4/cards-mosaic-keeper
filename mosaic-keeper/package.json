@@ -1,0 +1,9 @@
+{
+  "name": "mosaic-keeper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build a photomosaic with every selected image exactly once.",
+  "engines": { "node": ">=20.9.0" },
+  "scripts": { "mosaic": "node scripts/mosaic.cjs" },
+  "dependencies": { "sharp": ">=0.34.3 <0.36.0" }
+}
